@@ -289,7 +289,7 @@ under the License.
 	<repositories>
 		<repository>
 			<id>cloudera</id>
-			<url>https://repository.cloudera.com/artifactory/libs-release-local/</url>
+			<url>https://repository.cloudera.com/artifactory/repo/</url>
 		</repository>
 
 		<repository>
